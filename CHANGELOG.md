@@ -59,5 +59,3 @@
 ## 自举说明
 
 本技能同时充当 `sop-builder` 与 `ielts-writing` 自迭代部分的生成依据：`assets/self-iteration-section-template.md` 的 A 段被插入两个技能的 `SKILL.md`，B 段骨架被特化为各自的 `references/self-iteration.md`。此后用 `skill-optimizer` 优化 `skill-optimizer` 即形成闭环。
-
-<!-- sync-e2e-test-20261117 -->
